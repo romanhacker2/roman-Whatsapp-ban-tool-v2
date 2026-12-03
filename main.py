@@ -10,8 +10,6 @@ RESET="\033[0m"; BOLD="\033[1m"; GREEN="\033[92m"; RED="\033[91m"; YELLOW="\033[
 
 # ================== CONFIGURATION ==================
 WP_CHANNEL_1 = "https://whatsapp.com/channel/0029VauGb3Y8PgsFSRCWpN1G"
-TG_CHANNEL_1 = "https://t.me/banproofbydevil"
-TG_CHANNEL_2 = "https://t.me/lowpricebanservice"
 TG_CHANNEL_APP = "tg://resolve?domain=romanhacker2"
 OWNER_NUMBER = "923037224620"
 ADMIN_EMAIL = "romanhacker465@gmail.com"
@@ -106,22 +104,14 @@ def countdown_timer(seconds, msg="Opening next channel"):
 def verification_gate():
     clear(); show_banner()
     print(f"\n{RED}{BOLD}  ⚠️  JOINING VERIFICATION REQUIRED  ⚠️{RESET}\n")
-    print(f"{WHITE}  Please join all official channels to unlock the tool.{RESET}\n")
+    print(f"{WHITE}  Please join our official channels to unlock the tool.{RESET}\n")
     time.sleep(1)
     
     print(f"{CYAN}  [~] Opening WhatsApp Channel...{RESET}")
     open_app_intent(WP_CHANNEL_1, "com.whatsapp")
-    countdown_timer(15, "Opening Telegram Channel 1")
+    countdown_timer(15, "Opening Telegram Channel")
     
-    print(f"{CYAN}  [~] Opening Telegram Channel 1...{RESET}")
-    open_app_intent(TG_CHANNEL_1)
-    countdown_timer(15, "Opening Telegram Channel 2")
-    
-    print(f"{CYAN}  [~] Opening Telegram Channel 2...{RESET}")
-    open_app_intent(TG_CHANNEL_2)
-    countdown_timer(15, "Opening Main Telegram Channel")
-    
-    print(f"{CYAN}  [~] Opening Main Telegram Channel...{RESET}")
+    print(f"{CYAN}  [~] Opening Telegram Channel...{RESET}")
     open_app_intent(TG_CHANNEL_APP)
     
     print(f"\n{GREEN}  [✓] All channels opened. Please join and return here.{RESET}")
